@@ -4,7 +4,9 @@
 Owner: PM
 
 Templates:
+
 [PR doc template](https://docs.google.com/document/d/1jMxaBv3tnxdR13dT9DniVxEL6Oqay7rHcJ3eCjmD4kA/preview)
+
 [FAQ doc template](https://docs.google.com/document/d/1LBEaot-s17IlhRbosie5rtsId5Qs1kyNTaeoIe5EvtQ/preview)
 ### BRD - Business requirement document
 Owner: PM
