@@ -50,3 +50,5 @@ Major content:
 ## Product User Document
 ### End User Document
 ### Admin Document
+# References
+[Technical Documentation in Software Development: Types, Best Practices, and Tools](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/#:~:text=And%20different%20types%20of%20documents,arising%20between%20stakeholders%20and%20developers.)
