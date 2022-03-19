@@ -1,7 +1,7 @@
 # Tech Team Roles
 ### Product manager - PM
-### Tech Project Manager - TPM
 ### UX Designer - UX
+### Tech Project Manager - TPM
 ### Software Development Engineer - SDE
 Frontend engineer
 
