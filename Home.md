@@ -1,3 +1,3 @@
-Welcome to the Home A Buddy Project wiki!
+Welcome to the Furiends Project wiki!
 
 This Wiki contains a brief plan for the project.
